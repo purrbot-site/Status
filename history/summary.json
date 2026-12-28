@@ -13,7 +13,7 @@
     "time": 511,
     "timeDay": 358,
     "timeWeek": 380,
-    "timeMonth": 423,
+    "timeMonth": 426,
     "timeYear": 476,
     "dailyMinutesDown": {}
   },
@@ -24,17 +24,17 @@
     "slug": "website",
     "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeDay": "90.88%",
+    "uptimeWeek": "98.70%",
+    "uptimeMonth": "99.70%",
+    "uptimeYear": "99.98%",
     "time": 359,
     "timeDay": 333,
     "timeWeek": 578,
-    "timeMonth": 661,
+    "timeMonth": 666,
     "timeYear": 368,
     "dailyMinutesDown": {
-      "2026-12-28": 0
+      "2026-12-28": 131
     }
   },
   {
@@ -51,7 +51,7 @@
     "time": 412,
     "timeDay": 318,
     "timeWeek": 360,
-    "timeMonth": 405,
+    "timeMonth": 409,
     "timeYear": 407,
     "dailyMinutesDown": {}
   }
