@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 511,
-    "timeDay": 338,
-    "timeWeek": 387,
+    "timeDay": 358,
+    "timeWeek": 380,
     "timeMonth": 423,
-    "timeYear": 477,
+    "timeYear": 476,
     "dailyMinutesDown": {}
   },
   {
@@ -22,18 +22,20 @@
     "url": "https://purrbot.site",
     "icon": "https://purrbot.site/assets/img/avatar.png",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 359,
-    "timeDay": 522,
-    "timeWeek": 617,
-    "timeMonth": 667,
+    "timeDay": 333,
+    "timeWeek": 578,
+    "timeMonth": 661,
     "timeYear": 368,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-28": 0
+    }
   },
   {
     "name": "Purrbot API [api.purrbot.site/*]",
@@ -46,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 413,
-    "timeDay": 329,
-    "timeWeek": 370,
+    "time": 412,
+    "timeDay": 318,
+    "timeWeek": 360,
     "timeMonth": 405,
-    "timeYear": 408,
+    "timeYear": 407,
     "dailyMinutesDown": {}
   }
 ]
